@@ -516,6 +516,7 @@
       <Label id="completeCall" text="Complete Visit" translationStatus="7"/>
       <Label id="orderHeader" text="Header" translationStatus="7"/>
       <Label id="orderItems" text="Items" translationStatus="7"/>
+      <!--Comment Added By Gaurav-->
       <Label id="surveyDetailProductPrefix" text="Product: " translationStatus="7"/>
       <Label id="surveyStandardACtivities" text="Standard Survey Activities" translationStatus="7"/>
       <Label id="NoResponsibleFoundByWorkflow" text="No responsible could be found by workflow. Ensure that at least one user with role WorkflowDispatcher is configured. Object has been saved without state transition." translationStatus="7"/>
